@@ -1,0 +1,1092 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" href="favicon.ico" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>
+      Sheila Pérez Elvira - Cloud Computing & Security Administrator
+    </title>
+
+    <!-- SEO -->
+    <meta
+      name="description"
+      content="Sheila Pérez Elvira, Cloud Computing & Security Administrator con certificaciones en Microsoft Azure AZ-104, AZ-305 y AZ-500."
+    />
+    <meta
+      name="keywords"
+      content="cloud computing, architecture, security administrator."
+    />
+    <meta name="author" content="Sheila Pérez Elvira" />
+    <link rel="canonical" href="https://sheilaperez.com/" />
+    <meta name="last-modified" content="2024-12-19" />
+
+    <!-- Open Graph -->
+    <meta
+      property="og:title"
+      content="Sheila Pérez Elvira - Cloud Computing & Security Administrator"
+    />
+    <meta
+      property="og:description"
+      content="Cloud Computing & Security Administrator con certificaciones en Microsoft Azure AZ-104, AZ-305 y AZ-500."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sheilaperez.com/" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta
+      name="twitter:title"
+      content="Sheila Pérez Elvira - Cloud Computing & Security Administrator"
+    />
+    <meta
+      name="twitter:description"
+      content="Cloud Computing & Security Administrator con certificaciones en Microsoft Azure AZ-104, AZ-305 y AZ-500."
+    />
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "Person",
+        "name": "Sheila Pérez Elvira",
+        "jobTitle": "Cloud Computing & Security Administrator",
+        "description": "Cloud Computing & Security Administrator con certificaciones en Microsoft Azure AZ-104, AZ-305 y AZ-500.",
+        "email": "sheilaperezelvira@gmail.com",
+        "url": "https://sheilaperez.com",
+        "sameAs": [
+          "https://www.linkedin.com/in/sheila-perez-elvira/",
+          "https://github.com/sheilaperezelvira-sep"
+        ],
+        "hasCredential": [
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Microsoft Azure AZ-104",
+            "credentialCategory": "certification",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Microsoft Azure"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Microsoft Azure AZ-305",
+            "credentialCategory": "certification",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Microsoft Azure"
+            }
+          },
+          {
+            "@type": "EducationalOccupationalCredential",
+            "name": "Microsoft Azure AZ-500",
+            "credentialCategory": "certification",
+            "recognizedBy": {
+              "@type": "Organization",
+              "name": "Microsoft Azure"
+            }
+          }
+        ]
+      }
+    </script>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+
+    <!-- Estilos -->
+    <style>
+      :root {
+        --bg: #020617;
+        --bg-alt: #020817;
+        --header-bg: #020617;
+        --card-bg: #020617;
+        --border: #1f2937;
+        --border-soft: #111827;
+        --accent: #22c55e;
+        --accent-soft: rgba(34, 197, 94, 0.18);
+        --accent-strong: rgba(34, 197, 94, 0.4);
+        --text: #e5e7eb;
+        --text-soft: #9ca3af;
+        --text-dim: #6b7280;
+        --radius: 8px;
+        --shadow-card: 0 18px 45px rgba(0, 0, 0, 0.75);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Inter", system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", sans-serif;
+        background: radial-gradient(circle at 0 0, #0b1120 0, #020617 50%);
+        color: var(--text);
+      }
+
+      /* Top bar estilo terminal */
+      .topbar {
+        position: sticky;
+        top: 0;
+        z-index: 20;
+        background: rgba(2, 6, 23, 0.98);
+        border-bottom: 1px solid #0f172a;
+        backdrop-filter: blur(10px);
+      }
+
+      .topbar-inner {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 12px 20px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+      }
+
+      .brand {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 14px;
+        color: var(--accent);
+      }
+
+      .brand span.prompt {
+        color: var(--accent);
+      }
+
+      .brand span.name {
+        color: #e5e7eb;
+      }
+
+      nav {
+        display: flex;
+        gap: 20px;
+        font-size: 14px;
+      }
+
+      nav a {
+        color: var(--text-soft);
+        text-decoration: none;
+        position: relative;
+        padding-bottom: 2px;
+      }
+
+      nav a::after {
+        content: "";
+        position: absolute;
+        left: 0;
+        bottom: 0;
+        width: 0;
+        height: 1px;
+        background: var(--accent);
+        transition: width 0.2s ease;
+      }
+
+      nav a:hover {
+        color: var(--text);
+      }
+
+      nav a:hover::after {
+        width: 100%;
+      }
+
+      /* Layout principal */
+      .page {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 32px 20px 80px;
+      }
+
+      section {
+        margin-bottom: 60px;
+      }
+
+      .section-title {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 20px;
+        color: var(--accent);
+        text-align: center;
+        margin: 40px 0 24px;
+      }
+
+      .section-title span.muted {
+        color: var(--text-soft);
+      }
+
+      .section-subtitle {
+        max-width: 700px;
+        margin: 0 auto 28px;
+        font-size: 14px;
+        color: var(--text-soft);
+        text-align: center;
+      }
+
+      /* About me */
+      .about-wrapper {
+        display: grid;
+        grid-template-columns: minmax(0, 2.2fr) minmax(0, 1.3fr);
+        gap: 24px;
+        align-items: start;
+        max-width: 1000px;
+        margin: 0 auto;
+      }
+
+      .about-text {
+        font-size: 14px;
+        color: var(--text-soft);
+        line-height: 1.7;
+      }
+
+      .about-bullets {
+        font-family: "JetBrains Mono", monospace;
+        color: var(--accent);
+        font-size: 12px;
+        margin-top: 10px;
+      }
+
+      .terminal-card {
+        background: #0b1220;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+        padding: 14px 16px;
+        box-shadow: var(--shadow-card);
+        font-family: "JetBrains Mono", monospace;
+        font-size: 12px;
+        color: var(--text-soft);
+      }
+
+      .terminal-card .prompt {
+        color: var(--accent);
+      }
+
+      @media (max-width: 600px) {
+        .about-wrapper {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      /* Sección hero */
+      #inicio {
+        margin-top: 24px;
+      }
+
+      .hero {
+        display: grid;
+        grid-template-columns: 1fr;
+        justify-items: center;
+        gap: 24px;
+        align-items: start;
+      }
+
+      @media (max-width: 900px) {
+        .hero {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .hero-main {
+        background: linear-gradient(135deg, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 0.98));
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        padding: 28px 26px;
+        box-shadow: var(--shadow-card);
+        max-width: 900px;
+        width: 100%;
+        text-align: center;
+        justify-self: center;
+      }
+
+      .hero-eyebrow {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 12px;
+        color: var(--accent);
+        margin-bottom: 8px;
+      }
+
+      .hero-title {
+        font-size: 44px;
+        line-height: 1.15;
+        margin: 8px 0 8px;
+        letter-spacing: 1px;
+        text-transform: uppercase;
+      }
+
+      .hero-title span.accent {
+        color: var(--accent);
+      }
+
+      .hero-lead {
+        font-size: 15px;
+        color: var(--text-soft);
+        line-height: 1.6;
+        margin-bottom: 22px;
+      }
+
+      .hero-meta {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 22px;
+      }
+
+      .pill {
+        border-radius: 999px;
+        border: 1px solid var(--border);
+        padding: 6px 10px;
+        font-size: 12px;
+        color: var(--text-soft);
+        background: rgba(15, 23, 42, 0.9);
+      }
+
+      .pill strong {
+        color: var(--text);
+      }
+
+      .hero-actions {
+        display: inline-flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      /* Avatar circular estilo badge */
+      .avatar {
+        width: 120px;
+        height: 120px;
+        border-radius: 999px;
+        object-fit: cover;
+        display: block;
+        margin: 0 auto 12px;
+        border: 2px solid rgba(34, 197, 94, 0.45);
+        box-shadow:
+          0 0 0 6px rgba(34, 197, 94, 0.08),
+          0 12px 30px rgba(34, 197, 94, 0.25);
+        background: #0b1120;
+      }
+
+      .btn-primary {
+        border-radius: 999px;
+        padding: 8px 16px;
+        border: 1px solid var(--accent-strong);
+        background: radial-gradient(
+          circle at 0 0,
+          #22c55e 0,
+          #16a34a 40%,
+          #15803d 100%
+        );
+        color: #ecfdf5;
+        font-size: 13px;
+        text-decoration: none;
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+        box-shadow: 0 12px 30px rgba(34, 197, 94, 0.4);
+      }
+
+      .btn-secondary {
+        border-radius: 999px;
+        padding: 8px 14px;
+        border: 1px solid var(--border);
+        background: rgba(15, 23, 42, 0.9);
+        font-size: 13px;
+        text-decoration: none;
+        color: var(--text-soft);
+        display: inline-flex;
+        align-items: center;
+        gap: 8px;
+      }
+
+      .btn-secondary:hover {
+        color: var(--text);
+        border-color: var(--accent-soft);
+      }
+
+      .btn-primary span.icon,
+      .btn-secondary span.icon {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+      }
+
+      /* Eliminamos estilos del panel lateral para diseño centrado */
+
+      /* Experiencia */
+      .xp-list {
+        display: flex;
+        flex-direction: column;
+        gap: 20px;
+      }
+
+      .xp-card {
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: rgba(15, 23, 42, 0.96);
+        padding: 20px 22px 18px;
+        box-shadow: var(--shadow-card);
+      }
+
+      .xp-header {
+        display: flex;
+        justify-content: space-between;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-bottom: 10px;
+      }
+
+      .xp-role {
+        font-weight: 600;
+      }
+
+      .xp-company {
+        font-size: 13px;
+        color: var(--text-soft);
+        margin-bottom: 4px;
+      }
+
+      .xp-location {
+        font-size: 12px;
+        color: var(--text-dim);
+      }
+
+      .xp-dates {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 12px;
+        color: var(--accent);
+        white-space: nowrap;
+      }
+
+      .xp-body {
+        font-size: 13px;
+        color: var(--text-soft);
+      }
+
+      .xp-body ul {
+        list-style: none;
+        padding-left: 0;
+        margin: 6px 0 0;
+      }
+
+      .xp-body li {
+        margin-bottom: 4px;
+      }
+
+      .xp-body li::before {
+        content: "> ";
+        color: var(--accent);
+        font-family: "JetBrains Mono", monospace;
+      }
+
+      /* Certificaciones */
+      .cert-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 18px;
+      }
+
+      @media (max-width: 720px) {
+        .cert-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .cert-card {
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: #020617;
+        padding: 18px 18px 14px;
+        box-shadow: var(--shadow-card);
+        position: relative;
+        overflow: hidden;
+      }
+
+      .cert-card::before {
+        content: "";
+        position: absolute;
+        inset: 0;
+        background: radial-gradient(
+          circle at 0 0,
+          rgba(34, 197, 94, 0.16),
+          transparent 60%
+        );
+        opacity: 0.9;
+        pointer-events: none;
+      }
+
+      .cert-inner {
+        position: relative;
+        z-index: 1;
+      }
+
+      .cert-icon {
+        width: 36px;
+        height: 36px;
+        border-radius: 999px;
+        border: 1px solid var(--accent-soft);
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        margin-bottom: 10px;
+        background: radial-gradient(circle at 0 0, #22c55e 0, #14532d 85%);
+      }
+
+      .cert-icon span {
+        font-size: 18px;
+        color: #ecfdf5;
+      }
+
+      .cert-title {
+        font-weight: 600;
+        font-size: 15px;
+        margin-bottom: 4px;
+      }
+
+      .cert-org {
+        font-size: 12px;
+        color: var(--text-soft);
+        margin-bottom: 6px;
+      }
+
+      .cert-meta {
+        font-size: 11px;
+        color: #bbf7d0;
+        background: rgba(22, 163, 74, 0.14);
+        border-radius: 999px;
+        padding: 4px 8px;
+        display: inline-block;
+        border: 1px solid rgba(34, 197, 94, 0.35);
+        margin-bottom: 6px;
+      }
+
+      .cert-body {
+        font-size: 12px;
+        color: var(--text-soft);
+      }
+
+      /* Habilidades */
+      .skills-grid {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 16px;
+      }
+
+      @media (max-width: 900px) {
+        .skills-grid {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 600px) {
+        .skills-grid {
+          grid-template-columns: 1fr;
+        }
+      }
+
+      .skills-card {
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: rgba(15, 23, 42, 0.96);
+        padding: 14px 14px 10px;
+      }
+
+      .skills-card-title {
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+        color: var(--accent);
+        margin-bottom: 6px;
+      }
+
+      .skills-card ul {
+        list-style: none;
+        padding-left: 0;
+        margin: 0;
+        font-size: 12px;
+        color: var(--text-soft);
+      }
+
+      .skills-card li::before {
+        content: "- ";
+        color: var(--accent);
+        font-family: "JetBrains Mono", monospace;
+      }
+
+      /* Proyectos y contacto (placeholder sencillo) */
+      .projects-list,
+      .contact-block {
+        border-radius: 10px;
+        border: 1px solid var(--border);
+        background: rgba(15, 23, 42, 0.96);
+        padding: 18px 18px 14px;
+        font-size: 13px;
+        color: var(--text-soft);
+      }
+
+      .projects-list p,
+      .contact-block p {
+        margin: 0 0 8px;
+      }
+
+      .contact-link {
+        color: var(--accent);
+        text-decoration: none;
+        font-family: "JetBrains Mono", monospace;
+        font-size: 13px;
+      }
+
+      .contact-link:hover {
+        text-decoration: underline;
+      }
+
+      footer {
+        max-width: 1100px;
+        margin: 0 auto;
+        padding: 0 20px 26px;
+        font-size: 11px;
+        color: var(--text-dim);
+        display: flex;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      @media (max-width: 600px) {
+        footer {
+          flex-direction: column;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <!-- Barra superior -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <div class="brand">
+          <span class="prompt">&gt; </span><span class="name">sheilaperezelvira</span>
+        </div>
+        <nav>
+          <a href="#inicio">Inicio</a>
+          <a href="#sobre-mi">Sobre mí</a>
+          <a href="#experiencia">Experiencia</a>
+          <a href="#certificaciones">Certificaciones</a>
+          <a href="#habilidades">Habilidades</a>
+          <a href="#proyectos">Proyectos</a>
+          <a href="#contacto">Contacto</a>
+        </nav>
+      </div>
+    </header>
+
+    <div class="page">
+      <!-- INICIO / HERO -->
+      <section id="inicio">
+        <div class="hero">
+          <div class="hero-main">
+            <img
+              src="./assets/sheila-perez-elvira.jpg"
+              alt="Foto de Sheila Pérez Elvira"
+              class="avatar"
+              loading="lazy"
+              onerror="this.onerror=null;this.src='https://via.placeholder.com/120?text=Foto';"
+            />
+            <div class="hero-eyebrow">&gt; initializing_security_consultant.exe</div>
+            <h1 class="hero-title">
+              SHEILA PÉREZ ELVIRA
+            </h1>
+            <p class="hero-lead">CLOUD COMPUTING & SECURITY ADMINISTRATOR</p>
+
+            <div class="hero-meta">
+              <div class="pill"><strong>+1 año</strong>&nbsp;en cloud computing</div>
+              <div class="pill">Experiencia en Cloud Computing</div>
+              <div class="pill">Perfil híbrido técnico &amp; 
+          
+              </div>
+            </div>
+
+            <div class="hero-actions">
+              <a href="mailto:sheilaperezelvira@outlook.com" class="btn-primary">
+                <span class="icon">&gt;</span>
+                <span>CONTÁCTAME</span>
+              </a>
+              <a
+                href="https://www.linkedin.com/in/sheila-perez-elvira/"
+                target="_blank"
+                rel="noreferrer"
+                class="btn-secondary"
+              >
+                <span class="icon">ln</span>
+                <span>Ver perfil en LinkedIn</span>
+              </a>
+            </div>
+          </div>
+
+          <!-- Diseño centrado: retirado panel lateral -->
+        </div>
+      </section>
+
+      <!-- SOBRE MÍ -->
+      <section id="sobre-mi">
+        <h2 class="section-title">&gt; whoami</h2>
+        <div class="about-wrapper">
+          <div class="about-text">
+            <p>
+              Profesional dinámica y proactiva con experiencia en gestión administrativa, recientemente he pivotado al sector IT, mi verdadera pasión desde temprana edad. He adquirido habilidades técnicas y conocimientos en Cloud Computing, complementando mi capacidad organizativa y de gestión. 
+            </p>
+            <p>
+              Mi objetivo es integrar ambas experiencias para aportar soluciones innovadoras y eficientes en proyectos tecnológicos. Apasionada por el aprendizaje continuo y los desafíos, estoy lista para contribuir al éxito de equipos multidisciplinarios en el ámbito IT.
+            </p>
+            <div class="about-bullets">
+              &gt; Especializado en Cloud Computing<br />
+              &gt; Certificado por Microsoft Azure<br />
+              &gt; Enfoque práctico y orientado a resultados
+            </div>
+          </div>
+          <div class="terminal-card">
+            <div><span class="prompt">$</span> cat personal_info.txt</div>
+            <br />
+            <div>Nombre: Sheila Pérez Elvira</div>
+            <div>Rol: Cloud Computing & Security Administrator</div>
+            <div>Experiencia: 1+ años</div>
+            <div>Idiomas: Español (nativo), Inglés (B2)</div>
+            <div>Estado: Disponible para proyectos</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- EXPERIENCIA -->
+      <section id="experiencia">
+        <h2 class="section-title">&gt; experience <span class="muted">--verbose</span></h2>
+
+        <div class="xp-list">
+          <!-- Puesto 1 -->
+          <article class="xp-card">
+            <div class="xp-header">
+              <div>
+                <div class="xp-role">Cloud Computing & Security Administrator</div>
+                <div class="xp-company">Taut SL · Jornada completa</div>
+                <div class="xp-location">
+                  Madrid, Comunidad de Madrid, España · Híbrido
+                </div>
+              </div>
+              <div class="xp-dates"> actualidad</div>
+            </div>
+            <div class="xp-body">
+              <ul>
+                <li>
+                  Mi día a día consiste en coordinar con los proveedores IT, tanto para el desarrollo de nuevas herramientas como para el soporte técnico.
+ Traducir las necesidades del área financiera en requerimientos técnicos, y verifico que las soluciones cumplan las necesidades del negocio y los estándares de seguridad.
+                </li>
+              </ul>
+            </div>
+          </article>
+
+          <!-- Puesto 2 -->
+          <article class="xp-card">
+            <div class="xp-header">
+              <div>
+                <div class="xp-role">Prácticas Cloud –  (Microsoft Azure)</div>
+                <div class="xp-company">All Cloud Consulting</div>
+                <div class="xp-location">
+                  Madrid, Comunidad de Madrid, España · Presencial
+                </div>
+              </div>
+              <div class="xp-dates"></div>
+            </div>
+            <div class="xp-body">
+              <ul>
+                <li>Administración de usuarios y permisos en Azure AD y Dynamics 365.</li>
+                <li>
+                  Implementación de políticas de seguridad y control de acceso (RBAC).
+                </li>
+                <li>
+                  Supervisión de recursos y configuración de alertas en Azure Monitor.
+                </li>
+                <li>
+                  Participación en despliegues de infraestructura (IaC) mediante plantillas ARM y PowerShell.
+                </li>
+            
+                </li>
+              </ul>
+            </div>
+          </article>
+
+        
+
+      <!-- CERTIFICACIONES -->
+      <section id="certificaciones">
+        <h2 class="section-title">&gt; certifications.list()</h2>
+
+        <div class="cert-grid">
+          <article class="cert-card">
+            <div class="cert-inner">
+              <div class="cert-icon">
+                <span>🛡️</span>
+              </div>
+              <div class="cert-title">Microsoft Azure AZ-104</div>
+              <div class="cert-org">Microsoft Azure</div>
+              <div class="cert-meta">[ACTIVE] · Cloud Computing</div>
+              <div class="cert-body">
+                Certificación orientada a la administración de Azure, incluyendo servicios de almacenamiento, redes, máquinas virtuales y seguridad.
+              </div>
+            </div>
+          </article>
+
+          <article class="cert-card">
+            <div class="cert-inner">
+              <div class="cert-icon">
+                <span>☰</span>
+              </div>
+              <div class="cert-title">Microsoft Azure AZ-305</div>
+              <div class="cert-org">Microsoft Azure</div>
+              <div class="cert-meta">
+                [ACTIVE] · Cloud Computing
+              </div>
+              <div class="cert-body">
+                Certificación orientada a la arquitectura de Azure.
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+      <article class="cert-card">
+        <div class="cert-inner">
+          <div class="cert-icon">
+            <span>☰</span>
+          </div>
+          <div class="cert-title">Microsoft Azure AZ-500</div>
+          <div class="cert-org">Microsoft Azure</div>
+          <div class="cert-meta">
+            [ACTIVE] · Cloud Computing
+          </div>
+          <div class="cert-body">
+            Certificación orientada a la seguridad de Azure.
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+      <!-- HABILIDADES -->
+      <section id="habilidades">
+        <h2 class="section-title">
+          &gt; skills <span class="muted">--grouped-by(domain)</span>
+        </h2>
+
+        <div class="skills-grid">
+          <div class="skills-card">
+            <div class="skills-card-title">/cloud_computing</div>
+            <ul>
+              <li>Administración de entornos Microsoft Azure (identidades, red, almacenamiento, políticas).</li>
+              <li>Arquitectura Cloud: diseño de soluciones seguras y escalables.</li>
+              <li>Seguridad avanzada en Azure: Defender, NSG, bastionado, cumplimiento.</li>
+            </ul>
+          </div>
+
+          <div class="skills-card">
+            <div class="skills-card-title">/Automatización y DevOps</div>
+            <ul>
+              <li>PowerShell, Azure CLI, ARM Templates, Terraform</li>
+              <li>Implementación de pipelines básicos con Azure DevOps</li>
+            </ul>
+          </div>
+
+          <div class="skills-card">
+            <div class="skills-card-title">/Sistemas y Virtualización</div>
+            <ul>
+              <li>Seguridad en redes corporativas e industriales</li>
+              <li>Fortinet, segmentación y control de tráfico</li>
+              <li>Monitorización con Elastic, Nozomi, etc.</li>
+            </ul>
+          </div>
+
+          <div class="skills-card">
+            <div class="skills-card-title">/infra &amp; tooling</div>
+            <ul>
+              <li>Docker y virtualización (VMware)</li>
+              <li>Linux, Windows Server y entornos mixtos</li>
+              <li>Gestión de recursos y configuración de máquinas virtuales</li>
+            </ul>
+          </div>
+
+
+      <!-- PROYECTOS -->
+      <section id="proyectos">
+        <h2 class="section-title">
+          &gt; projects <span class="muted">--coming-soon</span>
+        </h2>
+        <div class="projects-list">
+          <p>
+            Implantación de procesos contables optimizados a través de soluciones tecnológicas en colaboración con el area de informática en el desarrollo e implatación de un ERP propio para la empresa.
+          </p>
+          <p>
+            Mientras tanto, puedes revisar algunos repositorios en
+            <a
+              href="https://github.com/sheilaperezelvira-sep"
+              target="_blank"
+              rel="noreferrer"
+              class="contact-link"
+              >GitHub</a
+            >.
+          </p>
+        </div>
+      </section>
+
+      <!-- CONTACTO -->
+      <section id="contacto">
+        <h2 class="section-title">&gt; contact.init()</h2>
+        <div class="about-wrapper">
+          <!-- Reuso del grid para dos columnas: info + formulario -->
+          <div>
+            <div class="contact-block">
+              <p><strong>Información de Contacto</strong></p>
+              <p>Email: <a href="mailto:sheilaperezelvira@outlook.com" class="contact-link">sheilaperezelvira@outlook.com</a></p>
+              <p>LinkedIn: <a href="https://www.linkedin.com/in/sheila-perez-elvira/" target="_blank" rel="noreferrer" class="contact-link">Perfil</a></p>
+              <p>GitHub: <a href="https://github.com/sheilaperezelvira-sep" target="_blank" rel="noreferrer" class="contact-link">Repositorio</a></p>
+            </div>
+            <div class="terminal-card" style="margin-top:10px;">
+              <div><span class="prompt">$</span> echo "Disponibilidad"</div>
+              <br />
+              <div>&gt; Disponible para proyectos de consultoría</div>
+              <div>&gt; Cloud Computing</div>
+              <div>&gt; Automatización y DevOps</div>
+              <div>&gt; Sistemas y Virtualización</div>
+            </div>
+          </div>
+
+          <form class="contact-block" onsubmit="event.preventDefault(); alert('Gracias, me pondré en contacto contigo.');">
+            <p><strong>Enviar Mensaje</strong></p>
+            <div style="display:grid; gap:10px;">
+              <input type="text" name="nombre" placeholder="Tu nombre" style="background:#0f172a;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:10px 12px;font-size:13px;" required />
+              <input type="email" name="email" placeholder="Tu email" style="background:#0f172a;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:10px 12px;font-size:13px;" required />
+              <input type="text" name="asunto" placeholder="Asunto" style="background:#0f172a;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:10px 12px;font-size:13px;" />
+              <textarea name="mensaje" placeholder="Tu mensaje" rows="6" style="background:#0f172a;border:1px solid var(--border);border-radius:8px;color:var(--text);padding:10px 12px;font-size:13px;"></textarea>
+              <button type="submit" class="btn-primary" style="justify-content:center;">ENVIAR MENSAJE</button>
+            </div>
+          </form>
+        </div>
+      </section>
+    </div>
+
+    <footer>
+      <span>© <span id="year"></span> Sheila Pérez Elvira</span>
+      <span>Portfolio técnico en evolución constante.</span>
+    </footer>
+
+    <script>
+      document.getElementById("year").textContent = new Date().getFullYear();
+    </script>
+
+    <!-- Readdy Agent Widget -->
+    <script
+      src="https://readdy.ai/api/public/assistant/widget?projectId=738c05e7-a833-484b-aa20-95cb9676a3eb"
+      mode="hybrid"
+      voice-show-transcript="true"
+      theme="dark"
+      size="compact"
+      accent-color="#10B981"
+      button-base-color="#000000"
+      button-accent-color="#10B981"
+      defer
+    ></script>
+  </body>
+</html>
+
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Sheila Pérez Elvira - Cloud Computing & Security Administrator | Cloud Computing y Seguridad</title>
+    <meta name="description" content="Sheila Pérez Elvira, Cloud Computing & Security Administrator con 1 años de experiencia. Servicios de Cloud Computing y Seguridad. Certificado Microsoft Azure AZ-104, AZ-305 y AZ-500." />
+    <meta name="keywords" content="Cloud Computing, Security Administrator, Microsoft Azure, AZ-104, AZ-305, AZ-500" />
+    <meta name="author" content="Sheila Pérez Elvira" />
+    <link rel="canonical" href="https://sheilaperez.com/" />
+    <meta name="last-modified" content="2024-12-19" />
+    
+    <!-- Open Graph -->
+    <meta property="og:title" content="Sheila Pérez Elvira - Cloud Computing & Security Administrator" />
+    <meta property="og:description" content="Cloud Computing & Security Administrator con certificaciones en Microsoft Azure AZ-104, AZ-305 y AZ-500." />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://sheilaperez.com/" />
+    
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Sheila Pérez Elvira - Cloud Computing & Security Administrator" />
+    <meta name="twitter:description" content="Cloud Computing & Security Administrator con certificaciones en Microsoft Azure AZ-104, AZ-305 y AZ-500." />
+    
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Sheila Pérez Elvira",
+      "jobTitle": "Cloud Computing & Security Administrator",
+      "description": "Cloud Computing & Security Administrator con certificaciones en Microsoft Azure AZ-104, AZ-305 y AZ-500.",
+      "email": "sheilaperezelvira@outlook.com",
+      "url": "https://sheilaperez.com",
+      "sameAs": [
+        "https://www.linkedin.com/in/sheila-perez-elvira/",
+        "https://github.com/sheilaperezelvira-sep"
+      ],
+      "knowsAbout": ["Cloud Computing", "Security Administrator", "Microsoft Azure", "AZ-104", "AZ-305", "AZ-500"],
+      "hasCredential": [
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Microsoft Azure AZ-104",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Microsoft Azure"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential", 
+          "name": "Microsoft Azure AZ-305",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Microsoft Azure"
+          }
+        },
+        {
+          "@type": "EducationalOccupationalCredential",
+          "name": "Microsoft Azure AZ-500",
+          "credentialCategory": "certification",
+          "recognizedBy": {
+            "@type": "Organization",
+            "name": "Microsoft Azure"
+          }
+        }
+      ]
+    }
+    </script>
+    
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    
+    <!-- Icons -->
+    <link href="https://cdn.jsdelivr.net/npm/remixicon@4.0.0/fonts/remixicon.css" rel="stylesheet">
+  </head>
+  <body>
+    <div id="root"></div>
+    
+    <!-- Readdy Agent Widget -->
+    <script 
+      src="https://readdy.ai/api/public/assistant/widget?projectId=738c05e7-a833-484b-aa20-95cb9676a3eb"
+      mode="hybrid"
+      voice-show-transcript="true"
+      theme="dark"
+      size="compact"
+      accent-color="#10B981"
+      button-base-color="#000000"
+      button-accent-color="#10B981"
+      defer
+    ></script>
+  </body>
+</html>
